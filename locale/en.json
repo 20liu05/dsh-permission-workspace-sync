@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Workspace permission sync",
+    "description": "Switching the permission mode (for example to Auto review) in one conversation applies the same mode to the other open conversations of that workspace. A new conversation adopts the mode the workspace's other conversations already use and never changes them; a new conversation alone in its workspace keeps the configured default. Reopening an old conversation applies the workspace's remembered mode. Other workspaces stay unchanged, and subagent sessions are never modified. The mode is remembered per workspace in the DSH data directory. A Sync switch beside the composer permission control turns it on or off at any time; the same field appears in Settings → Plugins."
+  }
+}

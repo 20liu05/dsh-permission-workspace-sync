@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sincronización de permisos del espacio de trabajo",
+    "description": "Al cambiar el modo de permiso (por ejemplo, a «Revisión automática») en una conversación, las demás conversaciones abiertas de ese espacio de trabajo adoptan el mismo modo. Una conversación nueva adopta el modo de las que ya están abiertas allí y no las modifica; si es la única de su espacio de trabajo, usa el permiso predeterminado de los ajustes. Al reabrir una conversación antigua se aplica el modo memorizado del espacio de trabajo. Los demás espacios de trabajo no cambian, y las sesiones de subagente nunca se modifican. El modo se recuerda por espacio de trabajo en el directorio de datos de DSH. Un interruptor «Sinc.» junto al control de permisos del compositor la activa o desactiva en cualquier momento; el mismo campo aparece en Ajustes → Complementos."
+  }
+}

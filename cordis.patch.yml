@@ -1,0 +1,4 @@
+# Workspace-wide permission sync. One inserted Host row; no configuration.
+- insert:
+    - id: permission-workspace-sync
+      name: "dsh-permission-workspace-sync"

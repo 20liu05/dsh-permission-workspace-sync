@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sincronização de permissões do espaço de trabalho",
+    "description": "Mudar o modo de permissão (por exemplo, para «Revisão automática») numa conversa aplica o mesmo modo às outras conversas abertas desse espaço de trabalho. Uma conversa nova adota o modo das que já estão abertas ali e não as altera; se for a única do seu espaço de trabalho, usa a permissão padrão das configurações. Reabrir uma conversa antiga aplica o modo memorizado do espaço de trabalho. Os outros espaços de trabalho não mudam e as sessões de subagente nunca são alteradas. O modo é memorizado por espaço de trabalho no diretório de dados do DSH. Um botão «Sinc.» junto ao controlo de permissões do compositor ativa ou desativa a sincronização a qualquer momento; o mesmo campo está em Configurações → Plug-ins."
+  }
+}

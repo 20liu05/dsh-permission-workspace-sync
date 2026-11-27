@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Synchronisation des permissions de l’espace de travail",
+    "description": "Changer le mode d’autorisation (par exemple vers « Examen automatique ») dans une conversation applique le même mode aux autres conversations ouvertes de cet espace de travail. Une nouvelle conversation reprend le mode des conversations déjà ouvertes dans cet espace de travail et ne les modifie pas ; si elle est la seule de son espace de travail, elle utilise l’autorisation par défaut des réglages. Rouvrir une ancienne conversation applique le mode mémorisé de l’espace de travail. Les autres espaces de travail restent inchangés et les sessions de sous-agent ne sont jamais modifiées. Le mode est mémorisé par espace de travail dans le répertoire de données de DSH. Un bouton « Sync » à droite du contrôle des permissions du compositeur l’active ou la désactive à tout moment ; le même champ figure dans Paramètres → Plugins."
+  }
+}

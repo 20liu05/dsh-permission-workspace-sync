@@ -1,0 +1,61 @@
+{
+  "name": "dsh-permission-workspace-sync",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness plugin: keep one permission mode across every conversation of a workspace, with a Sync switch in the composer tool row.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "permission",
+    "approval",
+    "workspace",
+    "sync"
+  ],
+  "license": "MIT",
+  "author": "20liu05",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "LICENSE",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.5",
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "^3.19.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/20liu05/dsh-permission-workspace-sync.git"
+  },
+  "homepage": "https://github.com/20liu05/dsh-permission-workspace-sync#readme",
+  "bugs": {
+    "url": "https://github.com/20liu05/dsh-permission-workspace-sync/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Berechtigungen im Arbeitsbereich synchronisieren",
+    "description": "Wird der Berechtigungsmodus (zum Beispiel „Automatische Prüfung“) in einer Unterhaltung gewechselt, übernehmen die anderen geöffneten Unterhaltungen desselben Arbeitsbereichs denselben Modus. Eine neue Unterhaltung übernimmt den Modus der dort bereits geöffneten Unterhaltungen und ändert diese nicht; ist sie die einzige ihres Arbeitsbereichs, gilt die eingestellte Standardberechtigung. Beim erneuten Öffnen einer alten Unterhaltung wird der gemerkte Modus des Arbeitsbereichs angewendet. Andere Arbeitsbereiche bleiben unverändert; Subagent-Sitzungen werden nie geändert. Der Modus wird pro Arbeitsbereich im DSH-Datenverzeichnis gespeichert. Ein Sync-Schalter rechts neben der Berechtigungssteuerung im Eingabebereich schaltet sie jederzeit ein oder aus; dasselbe Feld steht unter Einstellungen → Plugins."
+  }
+}
