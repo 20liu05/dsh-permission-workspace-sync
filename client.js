@@ -79,14 +79,17 @@ window.__ModuleLoader__.load({
 
     /** Styles for the switch; rendered by the component so unmounting removes them. */
     const CSS = `
-.dsh-psync{display:inline-flex;align-items:center;gap:5px;height:24px;padding:0 8px;border:0;border-radius:999px;background:transparent;color:var(--dsw-alias-label-secondary);font:inherit;font-size:12px;line-height:1;cursor:pointer;white-space:nowrap}
+.dsh-psync{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 8px;border:0;border-radius:999px;background:transparent;color:var(--dsw-alias-label-secondary);font:inherit;font-size:12px;line-height:1;cursor:pointer;white-space:nowrap}
 .dsh-psync:hover:not(:disabled){background:var(--dsw-alias-bg-layer-2);color:var(--dsw-alias-label-primary)}
 .dsh-psync:focus-visible{outline:2px solid var(--dsw-alias-brand-primary);outline-offset:2px}
 .dsh-psync:disabled{cursor:default;opacity:.55}
-.dsh-psync-dot{width:7px;height:7px;border-radius:50%;border:1.5px solid var(--dsw-alias-state-idle-primary);background:transparent;flex:none}
+.dsh-psync-track{position:relative;flex:none;box-sizing:border-box;width:28px;height:16px;border-radius:999px;border:1.5px solid var(--dsw-alias-state-idle-primary);background:transparent;transition:background-color .2s ease,border-color .2s ease}
+.dsh-psync-knob{position:absolute;top:50%;left:2px;box-sizing:border-box;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:var(--dsw-alias-state-idle-primary);transition:transform .2s cubic-bezier(.2,.8,.2,1),background-color .2s ease}
 .dsh-psync-on{color:var(--dsw-alias-label-primary)}
-.dsh-psync-on .dsh-psync-dot{border-color:var(--dsw-alias-brand-primary);background:var(--dsw-alias-brand-primary)}
+.dsh-psync-on .dsh-psync-track{border-color:var(--dsw-alias-brand-primary);background:transparent;background:color-mix(in srgb, var(--dsw-alias-brand-primary) 25%, transparent)}
+.dsh-psync-on .dsh-psync-knob{background:var(--dsw-alias-brand-primary);transform:translateX(11px)}
 .dsh-psync-busy{opacity:.7}
+@media (prefers-reduced-motion: reduce){.dsh-psync-track,.dsh-psync-knob{transition:none}}
 `
 
     /**
@@ -179,7 +182,9 @@ window.__ModuleLoader__.load({
           disabled: !ready || !writable || pending,
           onClick: click,
         },
-          r('span', { className: 'dsh-psync-dot', 'aria-hidden': true }),
+          r('span', { className: 'dsh-psync-track', 'aria-hidden': true },
+            r('span', { className: 'dsh-psync-knob' }),
+          ),
           r('span', { className: 'dsh-psync-label' }, t('label')),
         ),
       )
